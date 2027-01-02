@@ -1,0 +1,31 @@
+✔ seed and inventory conservation (10.059357ms)
+✔ receiving increments staged only (4.963935ms)
+✔ putaway transfers units without changing total (5.950279ms)
+✔ over-receipt and invalid quantities reject atomically (6.645245ms)
+✔ putaway cannot exceed staged or use unknown bins (0.553722ms)
+✔ duplicate receipt replays idempotently and conflicts reject (1.913106ms)
+✔ allocation moves available to reserved exactly (0.398971ms)
+✔ allocation blocks oversell and already allocated order (3.733174ms)
+✔ dispatch requires prior allocation and ships exactly once (2.692676ms)
+✔ count discrepancy hold blocks pick, putaway and dispatch (2.229559ms)
+✔ matching recount clears hold without adjustment (2.433557ms)
+✔ reviewed reconciliation updates available, not reserved (7.782311ms)
+✔ count below reservation cannot be reconciled (0.401423ms)
+✔ count can establish inventory in empty bin with supervisor adjustment (0.463812ms)
+✔ reconstruction produces exact live state, rejects invalid log and duplicate IDs (8.050382ms)
+✔ validation rejects unknown fields, unsafe IDs, invalid PO/order and weak reconciliation reason (0.658806ms)
+✔ audit contains all successful events only and ordered sequences (0.674006ms)
+✔ 500-event cap accepts existing retry but prevents uncontrolled growth (352.795538ms)
+✔ real UI wiring: complete transaction sequence, duplicate prevention, hold / approval, dispatch, persistent reload (39.874332ms)
+✔ corrupt log fail-closed and reset recovery (5.618434ms)
+✔ storage failure leaves current UI state unchanged (5.825878ms)
+✔ stale tab blocked from overwriting newer saved log (18.795086ms)
+✔ export button triggers downloadable object path in DOM double (11.491928ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 837.167591

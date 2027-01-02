@@ -1,0 +1,31 @@
+✔ RL-104 follows recover, verify, review, resolve (6.5406ms)
+✔ RL-104 blocks premature operations (4.533387ms)
+✔ RL-104 repeated replay produces no second effect (6.160112ms)
+✔ RL-105 follows recover, verify, review, resolve (5.112635ms)
+✔ RL-105 blocks premature operations (0.729323ms)
+✔ RL-105 repeated replay produces no second effect (1.636434ms)
+✔ RL-106 follows recover, verify, review, resolve (6.375611ms)
+✔ RL-106 blocks premature operations (2.471163ms)
+✔ RL-106 repeated replay produces no second effect (3.273713ms)
+✔ RL-107 follows recover, verify, review, resolve (0.726361ms)
+✔ RL-107 blocks premature operations (0.6155ms)
+✔ RL-107 repeated replay produces no second effect (1.972884ms)
+✔ explicit stale approval invalidation (0.803993ms)
+✔ unchanged edit does not invalidate review (4.195261ms)
+✔ regenerate invalidates old review even identical content (0.601437ms)
+✔ blank and overlong drafts rejected (3.938612ms)
+✔ all cases independent; duplicate prior fixture already accounted (6.340464ms)
+✔ closed cases read only (1.582812ms)
+✔ corrupted storage rejects stage, missing receipt and forged approval (1.093597ms)
+✔ reports are copies and no send fields are enabled (0.388983ms)
+✔ unknown actions and identifiers rejected (2.96405ms)
+✔ structured input validation rejects wrong tool, actor, approval, event, shape, result mode before any effects (0.791057ms)
+✔ duplicate fixture returns a validated no-op (1.086693ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 487.768719

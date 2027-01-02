@@ -1,0 +1,3 @@
+Native Chromium test: NOT RUN TO COMPLETION.
+Attempted launch on attached environment; /usr/bin/chromium invoked /usr/lib/chromium/chromium, which was missing (exit code 127). Default Playwright Chromium binary also absent.
+The supplied native-browser test is reproducible when Chromium is available. No native layout or browser smoke-test pass is claimed. Core / DOM harness receipts are separate.

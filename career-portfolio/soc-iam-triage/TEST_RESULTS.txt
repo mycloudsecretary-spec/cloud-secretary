@@ -1,0 +1,36 @@
+Sentinel Desk | verification receipt
+2027-01-02T14:17:42Z
+v24.24.0
+PASS initial queues and metrics
+PASS risk classification and score boundaries
+PASS first evidence starts investigation, repeat is idempotent
+PASS unchecking evidence preserves unique indices and records change
+PASS invalid evidence inputs rejected
+PASS new records cannot jump to closure or escalation
+PASS start review then require evidence and a valid owner
+PASS escalation records owner and unresolved state
+PASS unresolved alerts cannot be closed with invented outcomes
+PASS partial evidence blocks closure
+PASS high severity blocks closure until escalated
+PASS authorized maintenance alert closes with correct disposition
+PASS IAM overly broad approval is rejected
+PASS IAM all four evidence-supported recommendations work
+PASS IAM missing approval cannot recommend access
+PASS IAM partial evidence blocks recommendation
+PASS oversized decision note rejected
+PASS malformed saved states are rejected
+PASS tampered approval, evidence indices, unsupported owner rejected
+PASS audit limit does not partially mutate input
+PASS report distinguishes evidence, unknowns and real action boundaries
+PASS HTML output escapes hostile note strings
+22 core test groups passed
+PASS actual render, filters and empty state via DOM adapter
+PASS actual alert event handlers, preserved draft, validation, closure
+PASS IAM handlers reject unsupported recommendation, persist approved scope
+PASS audit markup and state rehydration
+PASS report-generation and download plumbing (adapter)
+PASS confirmed reset and cancel
+PASS invalid storage recovery
+7 DOM event-adapter scenario groups passed (not real browser)
+Browser launch was attempted: Chromium executable unavailable (launcher target /usr/lib/chromium/chromium not found; Playwright browser cache absent). No real browser pass claimed.
+Single-file demo runtime has no external dependencies, no network calls, no external actions, and no real records.

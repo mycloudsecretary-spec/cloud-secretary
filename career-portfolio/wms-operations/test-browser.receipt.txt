@@ -1,0 +1,4 @@
+2027-01-02 cloud environment browser run status: NOT RUN.
+Playwright launch attempted using /usr/bin/chromium, but wrapper reports /usr/lib/chromium/chromium not found (exit 127).
+Playwright-managed Chromium expected at [local browser path]; executable does not exist.
+No browser engine or renderer available for actual Playwright checks. No network installation attempted. See README and test-browser.cjs for reproducible browser checks. DOM-double test results are in test.receipt.txt and are not browser validation.

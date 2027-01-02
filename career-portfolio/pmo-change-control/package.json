@@ -1,0 +1,1 @@
+{"name":"project-delivery-control","version":"1.0.0","private":true,"description":"Fictional BSA/PMO change-control portfolio demo","scripts":{"test":"node test-core.js && node test-ui.js","test:browser":"node test-browser.js"},"devDependencies":{"playwright":"^1.51.1"}}

@@ -1,0 +1,24 @@
+PASS initial UI metrics
+PASS initial action gates
+PASS real reproduce handler
+PASS wrong tool UI error with zero new effect
+PASS mock permission gate rendered
+PASS mock invalid output visible
+PASS recovery updates ledger metric
+PASS replay displays no-op and unchanged ledger
+PASS verified draft visible
+PASS approval enables resolve
+PASS edit invalidates approval through input event
+PASS resolve and lock case
+PASS export event builds safe report
+PASS saved UI state reload
+PASS case selection RL-105
+PASS case selection RL-106
+PASS case selection RL-107
+PASS all four cases close without duplicates
+PASS cancel reset
+PASS confirmed reset
+PASS corrupt storage fallback
+PASS storage denied fallback
+PASS session works without localStorage
+RESULT 23 DOM-harness checks passed (not real browser rendering)
