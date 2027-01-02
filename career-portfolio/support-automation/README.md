@@ -55,7 +55,7 @@ node test-browser.cjs
 # Optional: CHROMIUM_PATH=/absolute/path/to/chromium node test-browser.cjs
 ```
 
-It exercises the local HTML entry point, invalid tool requests, exact receipt counts, editing and approval, actual evidence download, reload persistence, all four tickets, reset confirmation, corrupt storage, error and external-network monitoring, and a phone viewport. The attached test runner could not start native Chromium because the configured system executable pointed to an absent binary; **this end-to-end test is supplied but not recorded as passed here**. Native browser rendering, real assistive-technology behavior, all browser versions, and public-host deployment remain to be verified.
+It exercises the local HTML entry point, invalid tool requests, exact receipt counts, editing and approval, actual evidence download, reload persistence, all four tickets, reset confirmation, corrupt storage, error and external-network monitoring, and a phone viewport. The attached test runner could not start native Chromium because the configured system executable pointed to an absent binary; **this end-to-end test is supplied but not recorded as passed here**. The January 2 release was separately opened in desktop Chrome using the released HTML, and the main HTTP 429 recovery, replay, verification, draft review, resolution, and reload-persistence sequence was manually exercised. The public GitHub Pages HTML was retrieved successfully and matched the release bytes. See the [release verification report](../TEST-REPORT.md). The optional automated Chromium suite, all other browser versions, assistive-technology behavior, and physical mobile-device behavior are not claimed as verified.
 
 ## Scope / production considerations
 
